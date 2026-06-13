@@ -1,0 +1,242 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cyber-black: #f8fafc;
+  --color-cyber-navy: #ffffff;
+  --color-cyber-blue: #f1f5f9;
+  --color-cyber-cyan: #0891b2;
+  --color-cyber-purple: #7c3aed;
+  --color-cyber-gold: #b45309;
+  --color-cyber-emerald: #047857;
+  --color-cyber-orange: #c2410c;
+
+  /* Elevate gray readability with higher contrast variants for light mode */
+  --color-gray-100: #0f172a;
+  --color-gray-200: #1e293b;
+  --color-gray-300: #334155;
+  --color-gray-400: #475569;
+  --color-gray-500: #64748b;
+  --color-gray-600: #94a3b8;
+  
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular;
+
+  --animate-cyber-pulse: cyber-pulse 2s infinite ease-in-out;
+  --animate-laser-scan: laser-scan 4s infinite linear;
+  --animate-matrix-fade: matrix-fade 20s infinite linear;
+  --animate-float: float 6s infinite ease-in-out;
+
+  @keyframes cyber-pulse {
+    0%, 100% {
+      opacity: 0.2;
+      box-shadow: 0 0 15px rgba(8, 145, 178, 0.15);
+    }
+    50% {
+      opacity: 0.6;
+      box-shadow: 0 0 30px rgba(8, 145, 178, 0.35);
+    }
+  }
+  @keyframes laser-scan {
+    0% {
+      top: 0%;
+    }
+    50% {
+      top: 100%;
+    }
+    100% {
+      top: 0%;
+    }
+  }
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+}
+
+:root {
+  --background: #f8fafc;
+  --foreground: #0f172a;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-cyber-cyan);
+}
+
+/* Cybernetic Grid Overlay */
+.cyber-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(15, 23, 42, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.03) 1px, transparent 1px);
+  position: relative;
+  isolation: isolate;
+}
+
+.cyber-grid::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 50%, transparent 20%, var(--background) 90%);
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Glow Borders & Shadow Utilities */
+.glow-cyan {
+  box-shadow: 0 0 15px rgba(8, 145, 178, 0.1);
+  border-color: rgba(8, 145, 178, 0.25);
+}
+.glow-cyan:hover {
+  box-shadow: 0 0 25px rgba(8, 145, 178, 0.2);
+  border-color: rgba(8, 145, 178, 0.45);
+}
+
+.glow-purple {
+  box-shadow: 0 0 15px rgba(124, 58, 237, 0.1);
+  border-color: rgba(124, 58, 237, 0.25);
+}
+.glow-purple:hover {
+  box-shadow: 0 0 25px rgba(124, 58, 237, 0.2);
+  border-color: rgba(124, 58, 237, 0.45);
+}
+
+.glow-gold {
+  box-shadow: 0 0 15px rgba(180, 83, 9, 0.1);
+  border-color: rgba(180, 83, 9, 0.25);
+}
+.glow-gold:hover {
+  box-shadow: 0 0 25px rgba(180, 83, 9, 0.2);
+  border-color: rgba(180, 83, 9, 0.45);
+}
+
+/* Glassmorphism Panel */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 8px 32px rgba(15, 23, 42, 0.04);
+}
+
+/* Laser Scan Line */
+.laser-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #0891b2, #7c3aed, #0891b2, transparent);
+  box-shadow: 0 0 8px #0891b2;
+  animation: laser-scan 4s infinite linear;
+  pointer-events: none;
+}
+
+/* Cyber Badge Shapes */
+.cyber-clip {
+  clip-path: polygon(0 0, 92% 0, 100% 15%, 100% 100%, 8% 100%, 0 85%);
+}
+
+.cyber-clip-sm {
+  clip-path: polygon(0 0, 95% 0, 100% 10%, 100% 100%, 5% 100%, 0 90%);
+}
+
+.cyber-clip-header {
+  clip-path: polygon(0 0, 100% 0, 100% 75%, 97% 100%, 3% 100%, 0 75%);
+}
+
+/* Neon Text Gradient (adjusted for Light Mode background visibility) */
+.text-neon-cyan {
+  color: #0891b2;
+  text-shadow: 0 0 10px rgba(8, 145, 178, 0.25);
+}
+
+.text-neon-purple {
+  color: #7c3aed;
+  text-shadow: 0 0 10px rgba(124, 58, 237, 0.25);
+}
+
+.text-neon-gold {
+  color: #b45309;
+  text-shadow: 0 0 10px rgba(180, 83, 9, 0.25);
+}
+
+/* Matrix Background Simulation */
+.matrix-bg {
+  position: relative;
+  overflow: hidden;
+}
+
+.matrix-bg::after {
+  content: "01101001 01101110 01110100 01100101 01101100 01101100 01101001 01100111 01100101 01101110 01100011 01100101";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  font-family: monospace;
+  font-size: 10px;
+  color: rgba(8, 145, 178, 0.03);
+  word-break: break-all;
+  pointer-events: none;
+  line-height: 1.2;
+}
+
+
+
+/* Fix input text display inside registration/admin wizards */
+input, select, textarea {
+  color: #0f172a !important;
+  background-color: #ffffff !important;
+}
+
+input::placeholder {
+  color: #94a3b8 !important;
+}
+
+/* SVG graph overrides (Recharts widgets) */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke: rgba(15, 23, 42, 0.06) !important;
+}
+
+.recharts-tooltip-wrapper .recharts-default-tooltip {
+  background-color: #ffffff !important;
+  border-color: rgba(15, 23, 42, 0.1) !important;
+  color: #0f172a !important;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.1) !important;
+  border-radius: 12px;
+}
+
+.recharts-tooltip-wrapper .recharts-default-tooltip * {
+  color: #0f172a !important;
+}
+
+/* Specific widget items where dark mode center-text overlays were hardcoded */
+.absolute.flex.flex-col.items-center.justify-center.pointer-events-none span {
+  color: #0f172a !important;
+}
+.absolute.flex.flex-col.items-center.justify-center.pointer-events-none span.text-gray-500 {
+  color: #64748b !important;
+}

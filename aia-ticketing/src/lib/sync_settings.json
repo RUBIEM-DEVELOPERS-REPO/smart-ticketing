@@ -1,0 +1,26 @@
+{
+  "host": "",
+  "port": 5432,
+  "database": "",
+  "database_url": "",
+  "user": "",
+  "password": "",
+  "ssl": false,
+  "query": "SELECT * FROM registrations WHERE payment_status = 'paid'",
+  "mappings": {
+    "full_name": "Full Legal Name",
+    "email": "Email Address",
+    "phone": "Phone Number",
+    "organization": "Organization/Company",
+    "position": "Job Title / Position",
+    "ticket_category": "Ticket Class/Category",
+    "amount": "Amount Charged",
+    "payment_method": "Payment Mode",
+    "transaction_reference": "Txn Reference",
+    "country": "Country of Origin",
+    "city": "City of Residence"
+  },
+  "default_category": "standard",
+  "default_gender": "other",
+  "send_email": true
+}

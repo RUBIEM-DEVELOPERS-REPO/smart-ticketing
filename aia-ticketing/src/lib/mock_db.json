@@ -1,0 +1,3409 @@
+{
+  "events": [
+    {
+      "id": "evt-1779463200373",
+      "name": "AI For National Transformation - Zimbabwe 2.0",
+      "theme": "Build Zimbabwe's AI Future",
+      "description": "Build Zimbabwe's AI Future",
+      "venue": "Urban LifeStyle Hotel",
+      "city": "Masvingo",
+      "country": "Zimbabwe",
+      "start_date": "2026-06-17",
+      "end_date": "2026-06-18",
+      "valid_from": "2026-06-17T00:01",
+      "valid_until": "2026-06-18T23:59",
+      "registration_open": "2026-01-01T15:14",
+      "registration_close": "2026-06-08T00:00",
+      "website": "www.aiinstituteafrica.com",
+      "contact_email": "admin@aiinstituteafrica.com",
+      "contact_phone": "+263 78 643 4988",
+      "banner_url": "",
+      "is_active": true,
+      "created_at": "2026-05-22T15:20:00.372Z",
+      "ticket_tiers": [
+        {
+          "category": "student",
+          "label": "Student Pass",
+          "price": 300,
+          "currency": "USD",
+          "description": "Affordable academic pass for students and future leaders.",
+          "requirements": "Valid Standard Pass with QR Code",
+          "features": [
+            "Hotel",
+            "Dinner",
+            "Summit"
+          ],
+          "is_active": true
+        },
+        {
+          "category": "standard",
+          "label": "Standard Pass",
+          "price": 570,
+          "currency": "USD",
+          "description": "Perfect for professionals, researchers, and builders.",
+          "requirements": "Valid Standard Pass with QR Code",
+          "features": [
+            "Summit ",
+            "Dinner"
+          ],
+          "is_active": true
+        },
+        {
+          "category": "vip",
+          "label": "VIP Pass",
+          "price": 0,
+          "currency": "USD",
+          "description": "Ultra-exclusive premium experience for executives.",
+          "requirements": "Valid VIP Pass with QR Code",
+          "features": [
+            "Dinner",
+            "Summit",
+            "Hotel"
+          ],
+          "is_active": true
+        },
+        {
+          "category": "speaker",
+          "label": "Speaker Pass",
+          "price": 0,
+          "currency": "USD",
+          "description": "Complimentary pass for confirmed invited speakers.",
+          "requirements": "Valid Speaker Pass with a QR Code",
+          "features": [
+            "Dinner",
+            "Hotel",
+            "Summit"
+          ],
+          "is_active": true
+        },
+        {
+          "category": "standard",
+          "label": "Student Pass",
+          "price": 130,
+          "currency": "USD",
+          "description": "Student Pass",
+          "requirements": "Valid Student Pass with QR Code",
+          "features": [
+            "Summit",
+            "Dinner"
+          ],
+          "is_active": true
+        },
+        {
+          "category": "standard",
+          "label": "Standard Pass",
+          "price": 720,
+          "currency": "USD",
+          "description": "Perfect for professionals, researchers, and builders.",
+          "requirements": "Valid Standard Pass with QR Code",
+          "features": [
+            "Dinner",
+            "Summit",
+            "Hotel"
+          ],
+          "is_active": true
+        },
+        {
+          "category": "standard",
+          "label": "Standard Pass",
+          "price": 765,
+          "currency": "USD",
+          "description": "Perfect for professionals, researchers, and builders.",
+          "requirements": "Valid Standard Pass with QR Code",
+          "features": [
+            "Dinner",
+            "Summit",
+            "Hotel",
+            "Transport"
+          ],
+          "is_active": true
+        }
+      ]
+    },
+    {
+      "id": "evt-1779438242023",
+      "name": "AI TECH FORUM ZIMBABWE",
+      "theme": "Build Zimbabwe's AI Future",
+      "description": "Mastering AI Systems & Innovation",
+      "venue": "Urban LifeStyle Hotel",
+      "city": "Masvingo",
+      "country": "Zimbabwe",
+      "start_date": "2026-06-16",
+      "end_date": "2026-06-17",
+      "valid_from": "2026-06-16T00:01",
+      "valid_until": "2026-06-17T23:59",
+      "registration_open": "2026-01-01T08:24",
+      "registration_close": "2026-06-08T23:59",
+      "website": "www.aiinstituteafrica.com",
+      "contact_email": "admin@aiinstituteafrica.com",
+      "contact_phone": "+263 78 643 4988",
+      "banner_url": "",
+      "is_active": true,
+      "created_at": "2026-05-22T08:24:02.023Z",
+      "ticket_tiers": [
+        {
+          "category": "student",
+          "label": "Student Pass",
+          "price": 300,
+          "currency": "USD",
+          "description": "Student developer discount entry.",
+          "requirements": "Valid Student Pass with QR Code",
+          "features": [
+            "Hotel",
+            "Summit",
+            "Dinner"
+          ],
+          "is_active": true
+        },
+        {
+          "category": "standard",
+          "label": "Standard Pass",
+          "price": 570,
+          "currency": "USD",
+          "description": "Professional entry.",
+          "requirements": "Valid Standard Pass with QR Code",
+          "features": [
+            "Summit",
+            "Dinner"
+          ],
+          "is_active": true
+        },
+        {
+          "category": "vip",
+          "label": "VIP Pass",
+          "price": 0,
+          "currency": "USD",
+          "description": "VIP and Mentor access.",
+          "requirements": "Valid VIP Pass with QR Code",
+          "features": [
+            "Dinner",
+            "Hotel",
+            "Summit"
+          ],
+          "is_active": true
+        },
+        {
+          "category": "standard",
+          "label": "Standard Pass",
+          "price": 720,
+          "currency": "USD",
+          "description": "Professional entry.",
+          "requirements": "Valid Standard Pass with QR Code",
+          "features": [
+            "Summit",
+            "Hotel",
+            "Dinner"
+          ],
+          "is_active": true
+        },
+        {
+          "category": "student",
+          "label": "Student Pass",
+          "price": 130,
+          "currency": "USD",
+          "description": "Student developer discount entry.",
+          "requirements": "Valid Student Pass with QR Code",
+          "features": [
+            "Summit",
+            "Dinner"
+          ],
+          "is_active": true
+        },
+        {
+          "category": "standard",
+          "label": "Standard Pass",
+          "price": 765,
+          "currency": "USD",
+          "description": "Professional Entry",
+          "requirements": "Valid Standard Pass with QR Code",
+          "features": [
+            "Summit",
+            "Hotel",
+            "Transport",
+            "Dinner"
+          ],
+          "is_active": true
+        },
+        {
+          "category": "speaker",
+          "label": "Speaker Pass",
+          "price": 0,
+          "currency": "USD",
+          "description": "Perfect for Speakers",
+          "requirements": "Valid Speaker Pass with QR Code",
+          "features": [
+            "Hotel",
+            "Dinner",
+            "Summit"
+          ],
+          "is_active": true
+        }
+      ]
+    }
+  ],
+  "ticket_tiers": [
+    {
+      "category": "student",
+      "label": "Student Pass",
+      "price": 300,
+      "currency": "USD",
+      "description": "Student developer discount entry.",
+      "requirements": "Valid Student Pass with QR Code",
+      "features": [
+        "Hotel",
+        "Summit",
+        "Dinner"
+      ],
+      "is_active": true,
+      "id": "tier-0-evt-1779438242023",
+      "event_id": "evt-1779438242023"
+    },
+    {
+      "category": "standard",
+      "label": "Standard Pass",
+      "price": 570,
+      "currency": "USD",
+      "description": "Professional entry.",
+      "requirements": "Valid Standard Pass with QR Code",
+      "features": [
+        "Summit",
+        "Dinner"
+      ],
+      "is_active": true,
+      "id": "tier-1-evt-1779438242023",
+      "event_id": "evt-1779438242023"
+    },
+    {
+      "category": "vip",
+      "label": "VIP Pass",
+      "price": 0,
+      "currency": "USD",
+      "description": "VIP and Mentor access.",
+      "requirements": "Valid VIP Pass with QR Code",
+      "features": [
+        "Dinner",
+        "Hotel",
+        "Summit"
+      ],
+      "is_active": true,
+      "id": "tier-2-evt-1779438242023",
+      "event_id": "evt-1779438242023"
+    },
+    {
+      "category": "standard",
+      "label": "Standard Pass",
+      "price": 720,
+      "currency": "USD",
+      "description": "Professional entry.",
+      "requirements": "Valid Standard Pass with QR Code",
+      "features": [
+        "Summit",
+        "Hotel",
+        "Dinner"
+      ],
+      "is_active": true,
+      "id": "tier-3-evt-1779438242023",
+      "event_id": "evt-1779438242023"
+    },
+    {
+      "category": "student",
+      "label": "Student Pass",
+      "price": 130,
+      "currency": "USD",
+      "description": "Student developer discount entry.",
+      "requirements": "Valid Student Pass with QR Code",
+      "features": [
+        "Summit",
+        "Dinner"
+      ],
+      "is_active": true,
+      "id": "tier-4-evt-1779438242023",
+      "event_id": "evt-1779438242023"
+    },
+    {
+      "category": "standard",
+      "label": "Standard Pass",
+      "price": 765,
+      "currency": "USD",
+      "description": "Professional Entry",
+      "requirements": "Valid Standard Pass with QR Code",
+      "features": [
+        "Summit",
+        "Hotel",
+        "Transport",
+        "Dinner"
+      ],
+      "is_active": true,
+      "id": "tier-5-evt-1779438242023",
+      "event_id": "evt-1779438242023"
+    },
+    {
+      "category": "speaker",
+      "label": "Speaker Pass",
+      "price": 0,
+      "currency": "USD",
+      "description": "Perfect for Speakers",
+      "requirements": "Valid Speaker Pass with QR Code",
+      "features": [
+        "Hotel",
+        "Dinner",
+        "Summit"
+      ],
+      "is_active": true,
+      "id": "tier-6-evt-1779438242023",
+      "event_id": "evt-1779438242023"
+    },
+    {
+      "category": "student",
+      "label": "Student Pass",
+      "price": 300,
+      "currency": "USD",
+      "description": "Affordable academic pass for students and future leaders.",
+      "requirements": "Valid Standard Pass with QR Code",
+      "features": [
+        "Hotel",
+        "Dinner",
+        "Summit"
+      ],
+      "is_active": true,
+      "id": "tier-0-evt-1779463200373",
+      "event_id": "evt-1779463200373"
+    },
+    {
+      "category": "standard",
+      "label": "Standard Pass",
+      "price": 570,
+      "currency": "USD",
+      "description": "Perfect for professionals, researchers, and builders.",
+      "requirements": "Valid Standard Pass with QR Code",
+      "features": [
+        "Summit ",
+        "Dinner"
+      ],
+      "is_active": true,
+      "id": "tier-1-evt-1779463200373",
+      "event_id": "evt-1779463200373"
+    },
+    {
+      "category": "vip",
+      "label": "VIP Pass",
+      "price": 0,
+      "currency": "USD",
+      "description": "Ultra-exclusive premium experience for executives.",
+      "requirements": "Valid VIP Pass with QR Code",
+      "features": [
+        "Dinner",
+        "Summit",
+        "Hotel"
+      ],
+      "is_active": true,
+      "id": "tier-2-evt-1779463200373",
+      "event_id": "evt-1779463200373"
+    },
+    {
+      "category": "speaker",
+      "label": "Speaker Pass",
+      "price": 0,
+      "currency": "USD",
+      "description": "Complimentary pass for confirmed invited speakers.",
+      "requirements": "Valid Speaker Pass with a QR Code",
+      "features": [
+        "Dinner",
+        "Hotel",
+        "Summit"
+      ],
+      "is_active": true,
+      "id": "tier-3-evt-1779463200373",
+      "event_id": "evt-1779463200373"
+    },
+    {
+      "category": "standard",
+      "label": "Student Pass",
+      "price": 130,
+      "currency": "USD",
+      "description": "Student Pass",
+      "requirements": "Valid Student Pass with QR Code",
+      "features": [
+        "Summit",
+        "Dinner"
+      ],
+      "is_active": true,
+      "id": "tier-4-evt-1779463200373",
+      "event_id": "evt-1779463200373"
+    },
+    {
+      "category": "standard",
+      "label": "Standard Pass",
+      "price": 720,
+      "currency": "USD",
+      "description": "Perfect for professionals, researchers, and builders.",
+      "requirements": "Valid Standard Pass with QR Code",
+      "features": [
+        "Dinner",
+        "Summit",
+        "Hotel"
+      ],
+      "is_active": true,
+      "id": "tier-5-evt-1779463200373",
+      "event_id": "evt-1779463200373"
+    },
+    {
+      "category": "standard",
+      "label": "Standard Pass",
+      "price": 765,
+      "currency": "USD",
+      "description": "Perfect for professionals, researchers, and builders.",
+      "requirements": "Valid Standard Pass with QR Code",
+      "features": [
+        "Dinner",
+        "Summit",
+        "Hotel",
+        "Transport"
+      ],
+      "is_active": true,
+      "id": "tier-6-evt-1779463200373",
+      "event_id": "evt-1779463200373"
+    }
+  ],
+  "attendees": [
+    {
+      "id": "att-uuid-13",
+      "registration_id": "AIA-2026-STANDARD-01013",
+      "ticket_number": "STD-MPFGH52P-1013",
+      "serial_number": 1013,
+      "full_name": "John Doe 23",
+      "gender": "female",
+      "phone": "+263 77 1000013",
+      "email": "john.doe.23@example.com",
+      "country": "Rwanda",
+      "city": "Harare",
+      "organization": "Sasai Fintech",
+      "position": "Chief Technology Officer",
+      "event_id": "11111111-1111-1111-1111-111111111111",
+      "ticket_category": "standard",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "Machine Learning for Agriculture"
+      ],
+      "qr_token": "8a66224db591b65d5e3480fc60a058257263ebdc0017b0c47bc24b1c08b6fd90",
+      "created_at": "2026-05-08T12:17:14.729Z"
+    },
+    {
+      "id": "att-uuid-14",
+      "registration_id": "AIA-2026-STUDENT-01014",
+      "ticket_number": "STU-MPFGH52P-1014",
+      "serial_number": 1014,
+      "full_name": "Grace Nyathi 24",
+      "gender": "male",
+      "phone": "+263 77 1000014",
+      "email": "grace.nyathi.24@example.com",
+      "country": "United Kingdom",
+      "city": "Harare",
+      "organization": "Africom",
+      "position": "Data Scientist",
+      "event_id": "11111111-1111-1111-1111-111111111111",
+      "ticket_category": "student",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "AI in Healthcare & Medicine"
+      ],
+      "qr_token": "263db6e7649b3e7f4c5856b90d41ff7a6dd790249ea80881e72df2d326161fe6",
+      "created_at": "2026-05-07T12:17:14.729Z"
+    },
+    {
+      "id": "att-uuid-1779366934238",
+      "registration_id": "AIA-2026-STANDARD-33512",
+      "ticket_number": "STD-MPFH4PFU-33512",
+      "serial_number": 33512,
+      "full_name": "Takudzwa Emmanuel Chakanyuka",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263771166704",
+      "email": "chakanyukatakudzwasamuel@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "AI Institute Africa",
+      "position": "ICT Systems Engineer",
+      "event_id": "11111111-1111-1111-1111-111111111111",
+      "ticket_category": "standard",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "AI & National Development Keynote",
+        "AI in Healthcare & Medicine",
+        "Cybersecurity in the AI Era",
+        "AI Ethics & Governance Panel",
+        "AI for Education",
+        "Networking Luncheon",
+        "Closing Ceremony & Awards",
+        "Startup Pitch Competition",
+        "Smart Cities & Infrastructure",
+        "Youth in Tech Workshop",
+        "Digital Finance & FinTech",
+        "Machine Learning for Agriculture"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "445aa9e9fd9648373f1c7e1605038df7779bd49d7becdd9bba555afd209923ab",
+      "created_at": "2026-05-21T12:35:34.238Z"
+    },
+    {
+      "id": "att-uuid-1779371911680",
+      "registration_id": "AIA-2026-STANDARD-10161",
+      "ticket_number": "STD-MPFK3E2G-10161",
+      "serial_number": 10161,
+      "full_name": "Dr. Tatenda Chiri",
+      "phone": "+263777991122",
+      "email": "tatenda.chiri@transformationlabs.co.zw",
+      "organization": "Transformation Labs Africa",
+      "position": "Director of Applied Intelligence",
+      "ticket_category": "standard",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "AI & National Development Keynote",
+        "Digital Finance & FinTech"
+      ],
+      "qr_token": "8b1970e1b69671e5a4b29e8622ca198c3fd8e395441baa07ebd5207535193377",
+      "created_at": "2026-05-21T13:58:31.681Z"
+    },
+    {
+      "id": "att-uuid-1779372004257",
+      "registration_id": "AIA-2026-STANDARD-96977",
+      "ticket_number": "STD-MPFK5DI6-96977",
+      "serial_number": 96977,
+      "full_name": "Dr. Tatenda Chiri",
+      "gender": "male",
+      "date_of_birth": "1985-05-15",
+      "national_id": "12-345678-X-90",
+      "phone": "+263777991122",
+      "email": "tatenda.chiri@transformationlabs.co.zw",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "77 Innovation Way, Harare",
+      "organization": "Transformation Labs Africa",
+      "position": "Director of Applied Intelligence",
+      "event_id": "11111111-1111-1111-1111-111111111111",
+      "ticket_category": "standard",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "AI & National Development Keynote",
+        "Digital Finance & FinTech"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "f177d592beb1a7b3ca22e3733a44f66eab5b7ca59c9dc14de63a3914fe2a9948",
+      "created_at": "2026-05-21T14:00:04.257Z"
+    },
+    {
+      "id": "att-uuid-1779372595132",
+      "registration_id": "AIA-2026-STANDARD-52751",
+      "ticket_number": "STD-MPFKI1EQ-52751",
+      "serial_number": 52751,
+      "full_name": "Patience Mupikeni",
+      "gender": "female",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263785018505",
+      "email": "patiencemupikeni@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "AI Institute Africa",
+      "position": "AI Innovation Consultant",
+      "event_id": "11111111-1111-1111-1111-111111111111",
+      "ticket_category": "standard",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "AI & National Development Keynote",
+        "AI in Healthcare & Medicine",
+        "Cybersecurity in the AI Era",
+        "AI Ethics & Governance Panel",
+        "AI for Education",
+        "Networking Luncheon",
+        "Machine Learning for Agriculture"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "58cec9caa45f67348da5cc6b6814b7edf577400f08d29d3b390240f69a50c402",
+      "created_at": "2026-05-21T14:09:55.132Z"
+    },
+    {
+      "id": "att-uuid-1779374111410",
+      "registration_id": "AIA-2026-STANDARD-71246",
+      "ticket_number": "STD-MPFLEJD1-71246",
+      "serial_number": 71246,
+      "full_name": "Takudzwa Emmanuel Chakanyuka",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263715281168",
+      "email": "chakanyukatakudzwasamuel@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "AI Institute Africa",
+      "position": "AI Innovation Consultant",
+      "event_id": "11111111-1111-1111-1111-111111111111",
+      "ticket_category": "standard",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "AI & National Development Keynote",
+        "AI in Healthcare & Medicine",
+        "Cybersecurity in the AI Era"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "b67138871e3817696307f0db6d199d9f0ae5e90b3710db0bafd346c49de9c94f",
+      "created_at": "2026-05-21T14:35:11.410Z"
+    },
+    {
+      "id": "att-uuid-1779374523679",
+      "registration_id": "AIA-2026-STUDENT-62686",
+      "ticket_number": "STU-MPFLNDHF-62686",
+      "serial_number": 62686,
+      "full_name": "Takudzwa Emmanuel Chakanyuka",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263715281168",
+      "email": "chakanyukatakudzwasamuel@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "syui",
+      "position": "bnm,.",
+      "event_id": "11111111-1111-1111-1111-111111111111",
+      "ticket_category": "student",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "Youth in Tech Workshop",
+        "Digital Finance & FinTech"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "b16112de7f1e8de45b37453224540d876463c42d5b450b2f7012cfd446038f66",
+      "created_at": "2026-05-21T14:42:03.679Z"
+    },
+    {
+      "id": "att-uuid-1779375740160",
+      "registration_id": "AIA-2026-SPEAKER-70489",
+      "ticket_number": "SPK-MPFMDG4V-70489",
+      "serial_number": 70489,
+      "full_name": "Takudzwa Emmanuel Chakanyuka",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263715281168",
+      "email": "chakanyukatakudzwasamuel@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "BNM,./",
+      "position": "VM",
+      "event_id": "11111111-1111-1111-1111-111111111111",
+      "ticket_category": "speaker",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "Youth in Tech Workshop",
+        "Smart Cities & Infrastructure"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "b4f727a0e228594142b88190fe253cfd991af339c4d5fd25ae82a9f26bce3c61",
+      "created_at": "2026-05-21T15:02:20.160Z"
+    },
+    {
+      "id": "att-uuid-1779459021274",
+      "registration_id": "AIA-2026-STANDARD-17785",
+      "ticket_number": "STD-MPGZYG8T-17785",
+      "serial_number": 17785,
+      "full_name": "Takudzwa Emmanuel Chakanyuka",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263715281168",
+      "email": "chakanyukatakudzwasamuel@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "aiia",
+      "position": "kl",
+      "event_id": "11111111-1111-1111-1111-111111111111",
+      "ticket_category": "standard",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "AI & National Development Keynote",
+        "Closing Ceremony & Awards"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "56a6304cba47fb744daf169c62978ab04404fe9d7584268d60e3d07c43690e89",
+      "created_at": "2026-05-22T14:10:21.274Z"
+    },
+    {
+      "id": "att-uuid-1779808855913",
+      "registration_id": "AIA-2026-VIP-79933",
+      "ticket_number": "VIP-MPMS8MEA-79933",
+      "serial_number": 79933,
+      "full_name": "Grace Nyathi 16",
+      "gender": "male",
+      "phone": "+263 77 1000006",
+      "email": "grace nyathi 16",
+      "country": "South Africa",
+      "city": "Harare",
+      "organization": "Africom",
+      "position": "Data Scientist",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "vip",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "144cb715bf24f0a52d325cf02c613606c0279144cc4583ae12f5101e0d8d8329",
+      "created_at": "2026-05-26T15:20:55.913Z"
+    },
+    {
+      "id": "att-uuid-1779808855965",
+      "registration_id": "AIA-2026-VIP-50928",
+      "ticket_number": "VIP-MPMS8MFW-50928",
+      "serial_number": 50928,
+      "full_name": "Samantha Sibanda 22",
+      "gender": "male",
+      "phone": "+263 77 1000012",
+      "email": "samantha sibanda 22",
+      "country": "Kenya",
+      "city": "Harare",
+      "organization": "NUST",
+      "position": "Research Assistant",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "vip",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "25fe35c8a9cce9e8af600ef42fee1fe3579ae71de703e35326231e3003479e07",
+      "created_at": "2026-05-26T15:20:55.966Z"
+    },
+    {
+      "id": "att-uuid-1779814890748",
+      "registration_id": "AIA-2026-STANDARD-27191",
+      "ticket_number": "STD-MPMVTYVX-27191",
+      "serial_number": 27191,
+      "full_name": "Takudzwa Emmanuel Chakanyuka",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "0771166704",
+      "email": "patiencemupikeni@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "ai institute africa",
+      "position": "ghjkl",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "AI & National Development Keynote",
+        "AI in Healthcare & Medicine",
+        "Cybersecurity in the AI Era",
+        "Closing Ceremony & Awards",
+        "Startup Pitch Competition",
+        "Smart Cities & Infrastructure"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "711b634b2508f69cfda28bc538af40d494d8f3dd12408428210155e7c932150d",
+      "created_at": "2026-05-26T17:01:30.748Z"
+    },
+    {
+      "id": "att-uuid-1779896968015",
+      "registration_id": "AIA-2026-STUDENT-63530",
+      "ticket_number": "STU-MPO8P64F-63530",
+      "serial_number": 63530,
+      "full_name": "ghj",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263771166704",
+      "email": "malonmrk@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "fghj",
+      "position": "fghj",
+      "ticket_category": "student",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "Startup Pitch Competition",
+        "AI Ethics & Governance Panel",
+        "Cybersecurity in the AI Era",
+        "Digital Finance & FinTech"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "13c30f77e9a06217759ce13249d6382e74400839e49a5c443fd8369b03e59d2d",
+      "created_at": "2026-05-27T15:49:28.015Z"
+    },
+    {
+      "id": "att-uuid-1779901648614",
+      "registration_id": "AIA-2026-VIP-77501",
+      "ticket_number": "VIP-MPOBHHO7-77501",
+      "serial_number": 77501,
+      "full_name": "Takudzwa Emmanuel Kuwenyi",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263771417719",
+      "email": "samueltk832@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "AI Institute Africa",
+      "position": "ICT Systems Engineer",
+      "ticket_category": "vip",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "AI & National Development Keynote",
+        "AI in Healthcare & Medicine",
+        "Cybersecurity in the AI Era",
+        "AI Ethics & Governance Panel",
+        "AI for Education",
+        "Networking Luncheon",
+        "Machine Learning for Agriculture",
+        "Digital Finance & FinTech",
+        "Youth in Tech Workshop",
+        "Smart Cities & Infrastructure",
+        "Startup Pitch Competition",
+        "Closing Ceremony & Awards"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "2934a4764e81e44b2b4e288b2bd8064f7937b71e74d936a29f101f5793368e27",
+      "created_at": "2026-05-27T17:07:28.616Z"
+    },
+    {
+      "id": "att-uuid-1779905594664",
+      "registration_id": "AIA-2026-GENERAL-35025",
+      "ticket_number": "undefined-MPODU2HI-35025",
+      "serial_number": 35025,
+      "full_name": "Akim Sunganeyi",
+      "gender": "male",
+      "phone": "+263 77 000 0000",
+      "email": "akimsung44@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "Nicosiamotors",
+      "position": "",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "2d16ca78e14733e21904d5d46d0de16378255e35ede1f5aaf46ff9523c89c05f",
+      "created_at": "2026-05-27T18:13:14.665Z"
+    },
+    {
+      "id": "att-uuid-1779905606464",
+      "registration_id": "AIA-2026-GENERAL-41380",
+      "ticket_number": "undefined-MPODUBLP-41380",
+      "serial_number": 41380,
+      "full_name": "Basilio Jose",
+      "gender": "male",
+      "phone": "+263 77 000 0000",
+      "email": "basiliio.jose@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "JMA Consultancy SU LDA",
+      "position": "",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "6a6fb85cb7e8e8bf0f7ae8298e139a9971d1de825bca597ea10f51224202b016",
+      "created_at": "2026-05-27T18:13:26.464Z"
+    },
+    {
+      "id": "att-uuid-1779905619043",
+      "registration_id": "AIA-2026-GENERAL-50415",
+      "ticket_number": "undefined-MPODULB5-50415",
+      "serial_number": 50415,
+      "full_name": "Dexter Farai",
+      "gender": "male",
+      "phone": "0776110451",
+      "email": "dexterfarai4@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "Rundle",
+      "position": "",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "6e5eb082c8fd1579e00d394e95e013c6f327bfd58999ffad5910da79040362e3",
+      "created_at": "2026-05-27T18:13:39.043Z"
+    },
+    {
+      "id": "att-uuid-1779905627076",
+      "registration_id": "AIA-2026-GENERAL-21304",
+      "ticket_number": "undefined-MPODURI9-21304",
+      "serial_number": 21304,
+      "full_name": "Emmanuel Tapera",
+      "gender": "male",
+      "phone": "+263772542980",
+      "email": "etapera@cbz.co.zw",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "",
+      "position": "",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "e68da061dad0047d608f64ce1d1cc84e38bc9bd570ad6d41a14aa078f8248590",
+      "created_at": "2026-05-27T18:13:47.076Z"
+    },
+    {
+      "id": "att-uuid-1779905633157",
+      "registration_id": "AIA-2026-GENERAL-94322",
+      "ticket_number": "undefined-MPODUW76-94322",
+      "serial_number": 94322,
+      "full_name": "Chimwada",
+      "gender": "male",
+      "phone": "+263 77 223 5997",
+      "email": "gchimwada@cbz.co.zw",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "",
+      "position": "",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "4f8ac9c4202299d65a5ea8fb922a5a701ca7e2cd2f2017b1ab434a9254a34fc7",
+      "created_at": "2026-05-27T18:13:53.157Z"
+    },
+    {
+      "id": "att-uuid-1779905652624",
+      "registration_id": "AIA-2026-GENERAL-36516",
+      "ticket_number": "undefined-MPODVB7Z-36516",
+      "serial_number": 36516,
+      "full_name": "George Mutakura",
+      "gender": "male",
+      "phone": "0776892073",
+      "email": "gmutakura8@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "GeoTech Worldzw",
+      "position": "",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "bd0b1a6b98f41601e9de8603ebb8b6ed60884750ab7817f6f79c34619dce22ef",
+      "created_at": "2026-05-27T18:14:12.624Z"
+    },
+    {
+      "id": "att-uuid-1779905658105",
+      "registration_id": "AIA-2026-GENERAL-91313",
+      "ticket_number": "undefined-MPODVFG7-91313",
+      "serial_number": 91313,
+      "full_name": "GIBSON SIBANDA",
+      "gender": "male",
+      "phone": "+263773057126",
+      "email": "gsibanda@posb.co.zw",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "",
+      "position": "POSB (Procurement Executive)",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "e054dbce586b3e95faf6ad17f6bc1d45f707c9036c0125cce6be264a8c0ec022",
+      "created_at": "2026-05-27T18:14:18.105Z"
+    },
+    {
+      "id": "att-uuid-1779905664612",
+      "registration_id": "AIA-2026-GENERAL-53736",
+      "ticket_number": "undefined-MPODVKGW-53736",
+      "serial_number": 53736,
+      "full_name": "Dickson Hove",
+      "gender": "male",
+      "phone": "0774326955",
+      "email": "hovedickson@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "Unspecified",
+      "position": "",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "31a422e6fcaa6ba3dc77f881b610f689dc0bf5a5aa44de37de03d6946e66adb3",
+      "created_at": "2026-05-27T18:14:24.612Z"
+    },
+    {
+      "id": "att-uuid-1779905670018",
+      "registration_id": "AIA-2026-GENERAL-61202",
+      "ticket_number": "undefined-MPODVON4-61202",
+      "serial_number": 61202,
+      "full_name": "Cinthya",
+      "gender": "male",
+      "phone": "+263 77 343 4733",
+      "email": "info@nyangardc.net",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "",
+      "position": "",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "5437c8fc03b3232fda4098ff43f0739b7fc2d75709e993fdea5e9309c01c01e5",
+      "created_at": "2026-05-27T18:14:30.018Z"
+    },
+    {
+      "id": "att-uuid-1779905675448",
+      "registration_id": "AIA-2026-GENERAL-97678",
+      "ticket_number": "undefined-MPODVSTV-97678",
+      "serial_number": 97678,
+      "full_name": "Alfonce Mbizwo",
+      "gender": "male",
+      "phone": "+263777324651",
+      "email": "kambizwo@newsday.co.zw",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "AMH",
+      "position": "",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "ec4556c4bef24acec004d6772fa52758dbe03566f9307a11f4d0274a48949a2d",
+      "created_at": "2026-05-27T18:14:35.448Z"
+    },
+    {
+      "id": "att-uuid-1779905681021",
+      "registration_id": "AIA-2026-GENERAL-14040",
+      "ticket_number": "undefined-MPODVX4R-14040",
+      "serial_number": 14040,
+      "full_name": "Luckson Makatu",
+      "gender": "male",
+      "phone": "0779615081",
+      "email": "luckiem28@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "QOT Solutions",
+      "position": "",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "df3ea7a23bea11b9daa2d53ce0c6a726e68329524bdc8f4e897a6b3465d4b143",
+      "created_at": "2026-05-27T18:14:41.021Z"
+    },
+    {
+      "id": "att-uuid-1779905686953",
+      "registration_id": "AIA-2026-GENERAL-83684",
+      "ticket_number": "undefined-MPODW1PI-83684",
+      "serial_number": 83684,
+      "full_name": "Musavengana",
+      "gender": "male",
+      "phone": "0783267089",
+      "email": "mmachaya@gzu.ac.zw",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "",
+      "position": "",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "98d9fa169f52d4735961f96a2646f3dfdd087fdfaea5811b3d4a39dfc02fd7b2",
+      "created_at": "2026-05-27T18:14:46.953Z"
+    },
+    {
+      "id": "att-uuid-1779905692551",
+      "registration_id": "AIA-2026-GENERAL-42252",
+      "ticket_number": "undefined-MPODW611-42252",
+      "serial_number": 42252,
+      "full_name": "Munyaradzi Matindike",
+      "gender": "male",
+      "phone": "0774984359",
+      "email": "mmatindike@outlook.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "Axis Solutions",
+      "position": "",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "44082c6f961eb9b1db20ef4ef7a7f5595939c8a20c7f9d469e3c3ded63863938",
+      "created_at": "2026-05-27T18:14:52.551Z"
+    },
+    {
+      "id": "att-uuid-1779905698154",
+      "registration_id": "AIA-2026-GENERAL-41698",
+      "ticket_number": "undefined-MPODWACO-41698",
+      "serial_number": 41698,
+      "full_name": "Tendai Blessed Mufambisi",
+      "gender": "male",
+      "phone": "0773582791",
+      "email": "mufambisitendaiblessed@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "",
+      "position": "Student",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "bc4bd4e8ddbb069e68defba0bf65ea1e89966be844bbc26c1e250e083d31802e",
+      "created_at": "2026-05-27T18:14:58.154Z"
+    },
+    {
+      "id": "att-uuid-1779905702985",
+      "registration_id": "AIA-2026-GENERAL-93565",
+      "ticket_number": "undefined-MPODWE2W-93565",
+      "serial_number": 93565,
+      "full_name": "George Ngiza",
+      "gender": "male",
+      "phone": "+263 77 951 0812",
+      "email": "ngizageorge@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "",
+      "position": "",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "1749e05fbb944d90d1e2e97966ed01d213d2c32282fc7b69fc8a737b13220bd5",
+      "created_at": "2026-05-27T18:15:02.985Z"
+    },
+    {
+      "id": "att-uuid-1779905708299",
+      "registration_id": "AIA-2026-GENERAL-21782",
+      "ticket_number": "undefined-MPODWI6H-21782",
+      "serial_number": 21782,
+      "full_name": "Lovemore Mangena",
+      "gender": "male",
+      "phone": "#ERROR!",
+      "email": "mangenal@nursescouncil.co.zw",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "IPMZ",
+      "position": "",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "c2fa5d9ae4979aa50ed4f03d78af5d5258044aba6a7a55aa9ce77448cd55da32",
+      "created_at": "2026-05-27T18:15:08.299Z"
+    },
+    {
+      "id": "att-uuid-1779905713582",
+      "registration_id": "AIA-2026-GENERAL-17575",
+      "ticket_number": "undefined-MPODWM99-17575",
+      "serial_number": 17575,
+      "full_name": "Godwin",
+      "gender": "male",
+      "phone": "263716373556",
+      "email": "registry@ema.co.zw cc: eep@ema.co.zw",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "ZBC",
+      "position": "",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "b3142094fe551e37614c203a0a6cdddccef94bd2c4ec734584553af808630060",
+      "created_at": "2026-05-27T18:15:13.582Z"
+    },
+    {
+      "id": "att-uuid-1779905721071",
+      "registration_id": "AIA-2026-GENERAL-44716",
+      "ticket_number": "undefined-MPODWS1A-44716",
+      "serial_number": 44716,
+      "full_name": "Sitholinkosi Pisa Matavire",
+      "gender": "male",
+      "phone": "0714104603",
+      "email": "thunderstormsifanjani@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "INNOVATIVE ACADEMY",
+      "position": "",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "d0ac4ca02bbb55629d22eab8a866507f52bfffae91daa906dac9bd59befd71b2",
+      "created_at": "2026-05-27T18:15:21.071Z"
+    },
+    {
+      "id": "att-uuid-1779905727439",
+      "registration_id": "AIA-2026-GENERAL-62293",
+      "ticket_number": "undefined-MPODWWY6-62293",
+      "serial_number": 62293,
+      "full_name": "Siphiwe Karimakwenda",
+      "gender": "male",
+      "phone": "0740258966",
+      "email": "tsitsikarimakwenda@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "HyperionDev",
+      "position": "",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "general",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "17bcd4cfafa87a63928489cd680301b20ba20751daaac35b18fa94ef0e4046d4",
+      "created_at": "2026-05-27T18:15:27.439Z"
+    },
+    {
+      "id": "att-uuid-1779959218546",
+      "registration_id": "AIA-2026-STANDARD-70422",
+      "ticket_number": "STD-MPP9REXX-70422",
+      "serial_number": 70422,
+      "full_name": "fghjkl;",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263771166704",
+      "email": "mmarkmorris24@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "v",
+      "position": "g",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "AI for Education",
+        "AI Ethics & Governance Panel",
+        "Cybersecurity in the AI Era",
+        "Youth in Tech Workshop",
+        "Smart Cities & Infrastructure",
+        "Closing Ceremony & Awards"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "e1fd409de72ce142ccfe73f479282c1bc877d5c2d5fcf7290c06179277def2e8",
+      "created_at": "2026-05-28T09:06:58.546Z"
+    },
+    {
+      "id": "att-uuid-1779969966979",
+      "registration_id": "AIA-2026-STANDARD-71844",
+      "ticket_number": "STD-MPPG5SHA-71844",
+      "serial_number": 71844,
+      "full_name": "Test Multi",
+      "gender": "male",
+      "phone": "+263771234567",
+      "email": "test.multi@example.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "attendance_days": [
+        "Day 1"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "24da60f510d298094d2fabd0cb31b1d599a6da3d98d99db29bbc12a97cee59c7",
+      "created_at": "2026-05-28T12:06:06.979Z"
+    },
+    {
+      "id": "att-uuid-1779973008679",
+      "registration_id": "AIA-2026-VIP-38195",
+      "ticket_number": "VIP-MPPHYZGB-38195",
+      "serial_number": 38195,
+      "full_name": "Jane Imported",
+      "phone": "+263771234567",
+      "email": "jane.import@example.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "vip",
+      "qr_token": "4702838f1bdaed6bad79dcb4307fe8d65cd3fbb427295dfcbb7d0ef4716b1452",
+      "created_at": "2026-05-28T12:56:48.679Z"
+    },
+    {
+      "id": "att-uuid-1779973090850",
+      "registration_id": "AIA-2026-VIP-75034",
+      "ticket_number": "VIP-MPPI0QVF-75034",
+      "serial_number": 75034,
+      "full_name": "Jane Imported",
+      "phone": "+263771234567",
+      "email": "jane.import@example.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "vip",
+      "qr_token": "15961aa102526f42756c416d851489404edf12a3d99ac88b57af1bc02251a4d6",
+      "created_at": "2026-05-28T12:58:10.851Z"
+    },
+    {
+      "id": "att-uuid-1779973108697",
+      "registration_id": "AIA-2026-VIP-59628",
+      "ticket_number": "VIP-MPPI14NR-59628",
+      "serial_number": 59628,
+      "full_name": "Jane Imported",
+      "phone": "+263771234567",
+      "email": "jane.import@example.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "vip",
+      "qr_token": "b5bdca10ced2b2dc95b669ebff298008af3c31c4cccf93d7de2d532e56bb9564",
+      "created_at": "2026-05-28T12:58:28.697Z"
+    },
+    {
+      "id": "att-uuid-1779973798830",
+      "registration_id": "AIA-2026-STANDARD-81777",
+      "ticket_number": "STD-MPPIFX2F-81777",
+      "serial_number": 81777,
+      "full_name": "Takudzwa Emmanuel Chakanyuka",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263715281168",
+      "email": "chakanyukatakudzwasamuel@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "AI Institute Africa",
+      "position": "ICT Systems Engineer",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "standard",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "AI & National Development Keynote",
+        "AI in Healthcare & Medicine",
+        "Cybersecurity in the AI Era",
+        "Smart Cities & Infrastructure",
+        "Startup Pitch Competition",
+        "Closing Ceremony & Awards"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "8036e57e2f49cdc767fd64236d160df64b154caed0ceb75aeb33da2d9d98f02a",
+      "created_at": "2026-05-28T13:09:58.830Z"
+    },
+    {
+      "id": "att-uuid-1779983681403",
+      "registration_id": "AIA-2026-STANDARD-73764",
+      "ticket_number": "STD-MPPOBQKW-73764",
+      "serial_number": 73764,
+      "full_name": "Godswill Ndlovu",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263715281168",
+      "email": "ndlovugodswills@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "AI Institute Africa",
+      "position": "AI Innovation Futurist",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "AI & National Development Keynote",
+        "AI in Healthcare & Medicine",
+        "Cybersecurity in the AI Era",
+        "AI Ethics & Governance Panel",
+        "Networking Luncheon",
+        "AI for Education",
+        "Digital Finance & FinTech",
+        "Machine Learning for Agriculture",
+        "Youth in Tech Workshop",
+        "Smart Cities & Infrastructure",
+        "Startup Pitch Competition",
+        "Closing Ceremony & Awards"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "f9f75689457a044af8aa3405e1997a11bf504f096f634406928557f47d8b181d",
+      "created_at": "2026-05-28T15:54:41.403Z"
+    },
+    {
+      "id": "att-uuid-1779985656421",
+      "registration_id": "AIA-2026-STANDARD-98580",
+      "ticket_number": "STD-MPPPI2ID-98580",
+      "serial_number": 98580,
+      "full_name": "Takudzwa Emmanuel Chakanyuka",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263715281168",
+      "email": "chakanyukatakudzwasamuel@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "ccfgh",
+      "position": "jk",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-5-evt-1779463200373",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "Machine Learning for Agriculture",
+        "Digital Finance & FinTech",
+        "Youth in Tech Workshop",
+        "Smart Cities & Infrastructure",
+        "AI for Education",
+        "Networking Luncheon"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "2230ab2e1645ec6241e4fd65891367ad24435ccf4668a8a9b321a13ef289391e",
+      "created_at": "2026-05-28T16:27:36.421Z"
+    },
+    {
+      "id": "att-uuid-1779986579088",
+      "registration_id": "AIA-2026-STUDENT-39731",
+      "ticket_number": "STU-MPPQ1UFU-39731",
+      "serial_number": 39731,
+      "full_name": "Emmanuel Kuwenyi",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263771166704",
+      "email": "confluencesystemspvtltd@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "AI Institute Africa",
+      "position": "ICT Engineer",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "student",
+      "ticket_tier_id": "tier-0-evt-1779463200373",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "Digital Finance & FinTech",
+        "Cybersecurity in the AI Era",
+        "AI Ethics & Governance Panel",
+        "AI for Education",
+        "Closing Ceremony & Awards",
+        "Startup Pitch Competition"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "cba5f3ac7b1486f68b0a53d7a8ab9fe9f6ea786bdb0a98ce57165c8b7fe31643",
+      "created_at": "2026-05-28T16:42:59.088Z"
+    },
+    {
+      "id": "att-uuid-1780053992939",
+      "registration_id": "AIA-2026-STANDARD-73683",
+      "ticket_number": "STD-MPQU6RBZ-73683",
+      "serial_number": 73683,
+      "full_name": "Trevor Chaminuka",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263771166704",
+      "email": "confluencesystemspvtltd@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "AI Institute Africa",
+      "position": "ICT Systems Engineer",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "Machine Learning for Agriculture",
+        "AI & National Development Keynote",
+        "AI in Healthcare & Medicine",
+        "Cybersecurity in the AI Era",
+        "Youth in Tech Workshop",
+        "Startup Pitch Competition"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "8e89f66ecf11804338054a65fb1848077699fe3772908aec650dda1cb0858b62",
+      "created_at": "2026-05-29T11:26:32.939Z"
+    },
+    {
+      "id": "att-uuid-1780055203097",
+      "registration_id": "AIA-2026-STANDARD-61811",
+      "ticket_number": "STD-MPQUWP34-61811",
+      "serial_number": 61811,
+      "full_name": "Takudzwa Chakanyuka",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263771166704",
+      "email": "confluencesystemspvtltd@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "fdfg",
+      "position": "fdcc",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-6-evt-1779463200373",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "AI & National Development Keynote",
+        "AI in Healthcare & Medicine",
+        "Cybersecurity in the AI Era",
+        "AI Ethics & Governance Panel",
+        "AI for Education",
+        "Networking Luncheon",
+        "Closing Ceremony & Awards",
+        "Startup Pitch Competition",
+        "Smart Cities & Infrastructure",
+        "Youth in Tech Workshop",
+        "Digital Finance & FinTech",
+        "Machine Learning for Agriculture"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "0eeac9dd467474957b5238564ab130943160ea665bfec39c58d591098cb15c10",
+      "created_at": "2026-05-29T11:46:43.097Z"
+    },
+    {
+      "id": "att-uuid-1780056130801",
+      "registration_id": "AIA-2026-STANDARD PASS-93917",
+      "ticket_number": "undefined-MPQVGKWT-93917",
+      "serial_number": 93917,
+      "full_name": "Godswill Ndlovu",
+      "gender": "other",
+      "phone": "+263773456789",
+      "email": "ndlovugodswill9@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "TechNova Zimbabwe",
+      "position": "ICT Officer",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard pass",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "f9cc6c55c95d55045b61a12f3a607f28947c5588e1049228b34c1fe949a2d3fc",
+      "created_at": "2026-05-29T12:02:10.802Z"
+    },
+    {
+      "id": "att-uuid-1780056137732",
+      "registration_id": "AIA-2026-STANDARD PASS-31398",
+      "ticket_number": "undefined-MPQVGQ9U-31398",
+      "serial_number": 31398,
+      "full_name": "Ngwere Ngendeza",
+      "gender": "other",
+      "phone": "+263774567890",
+      "email": "ngendezangwere@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "Digital Horizon",
+      "position": "Project Coordinator",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard pass",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "02a27c30992d88036ecda919a724b6fc3471b70af4a4950e0ec262651a8a65d6",
+      "created_at": "2026-05-29T12:02:17.732Z"
+    },
+    {
+      "id": "att-uuid-1780057645176",
+      "registration_id": "AIA-2026-STANDARD PASS-73475",
+      "ticket_number": "undefined-MPQWD1EY-73475",
+      "serial_number": 73475,
+      "full_name": "Takudzwa Emmanuel Kuwenyi",
+      "gender": "other",
+      "phone": "+263771234567",
+      "email": "kuwenyirufaro@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "Confluence Systems Pvt Ltd",
+      "position": "Software Developer",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard pass",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "45bd9d054e8212b6fe9d9235c5c77b4227f858832f4106d5ce0dbd35c2490e55",
+      "created_at": "2026-05-29T12:27:25.176Z"
+    },
+    {
+      "id": "att-uuid-1780057650761",
+      "registration_id": "AIA-2026-STANDARD PASS-57873",
+      "ticket_number": "undefined-MPQWD5QG-57873",
+      "serial_number": 57873,
+      "full_name": "Takudzwa Samuel Chakanyuka",
+      "gender": "other",
+      "phone": "+263772345678",
+      "email": "mulundukwamercy@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "AI Institute Africa",
+      "position": "Business Analyst",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard pass",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "7aedb394f116bdc8673ea37f3a47cd0ae13ff43a184d4403dcaf68845369164a",
+      "created_at": "2026-05-29T12:27:30.761Z"
+    },
+    {
+      "id": "att-uuid-1780057656492",
+      "registration_id": "AIA-2026-STANDARD PASS-54689",
+      "ticket_number": "undefined-MPQWDA5N-54689",
+      "serial_number": 54689,
+      "full_name": "Godswill Ndlovu",
+      "gender": "other",
+      "phone": "+263773456789",
+      "email": "matyamarvelous@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "TechNova Zimbabwe",
+      "position": "ICT Officer",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard pass",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "4a12aff12f6f2edfb1f4f0a01f7efbede08b9edc89c9963aa341f761a79e604a",
+      "created_at": "2026-05-29T12:27:36.492Z"
+    },
+    {
+      "id": "att-uuid-1780057661482",
+      "registration_id": "AIA-2026-STANDARD PASS-56000",
+      "ticket_number": "undefined-MPQWDE08-56000",
+      "serial_number": 56000,
+      "full_name": "Ngwere Ngendeza",
+      "gender": "other",
+      "phone": "+263774567890",
+      "email": "shumbas282@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "Digital Horizon",
+      "position": "Project Coordinator",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard pass",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "a537c6bbab8745bd9d552b0ba4840bd094615ef30a00cc955e1433886be33d0a",
+      "created_at": "2026-05-29T12:27:41.482Z"
+    },
+    {
+      "id": "att-uuid-1780057665953",
+      "registration_id": "AIA-2026-STANDARD PASS-64256",
+      "ticket_number": "undefined-MPQWDHGF-64256",
+      "serial_number": 64256,
+      "full_name": "Godswill S Ndlovu",
+      "gender": "other",
+      "phone": "+263775678901",
+      "email": "mboniyeziso@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "NextGen Solutions",
+      "position": "Systems Administrator",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard pass",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "12a74f49cfe477c532e67cf42fb9c9af48ba5eda3cf54085b441bc527aa73ad0",
+      "created_at": "2026-05-29T12:27:45.953Z"
+    },
+    {
+      "id": "att-uuid-1780059651548",
+      "registration_id": "AIA-2026-VIP-56785",
+      "ticket_number": "VIP-MPQXK1JH-56785",
+      "serial_number": 56785,
+      "full_name": "Sample External Attendee",
+      "gender": "female",
+      "phone": "+263 77 111 2222",
+      "email": "external.attendee@example.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "External Partners Ltd",
+      "position": "Event Manager",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "vip",
+      "attendance_days": [
+        "Day 1",
+        "Day 2"
+      ],
+      "preferred_sessions": [
+        "AI Strategy",
+        "Networking"
+      ],
+      "dietary_preference": "Vegetarian",
+      "special_requirements": "Wheelchair access",
+      "qr_token": "75a68864e227822a9ad253adbc5958f5bffdd7f36f6863d5206a2fa7f45ec151",
+      "created_at": "2026-05-29T13:00:51.548Z"
+    },
+    {
+      "id": "att-uuid-1780066316368",
+      "registration_id": "AIA-2026-STANDARD-82740",
+      "ticket_number": "STD-MPR1IW5F-82740",
+      "serial_number": 82740,
+      "full_name": "Mr Shumba",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263715281168",
+      "email": "takuechakanyuka@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "UZ",
+      "position": "KKLL",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "AI & National Development Keynote",
+        "Cybersecurity in the AI Era",
+        "Smart Cities & Infrastructure",
+        "Youth in Tech Workshop",
+        "Digital Finance & FinTech"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "18b0166e3a08ba9d063bda04f1e74baa9a9b130eb628a4c77c600a4b2c3f6781",
+      "created_at": "2026-05-29T14:51:56.368Z"
+    },
+    {
+      "id": "att-uuid-1780066550800",
+      "registration_id": "AIA-2026-STANDARD PASS-28508",
+      "ticket_number": "undefined-MPR1NX1P-28508",
+      "serial_number": 28508,
+      "full_name": "Godswill S Ndlovu",
+      "gender": "other",
+      "phone": "+263775678901",
+      "email": "mavischaka123@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "organization": "NextGen Solutions",
+      "position": "Systems Administrator",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard pass",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [],
+      "qr_token": "029faf81abd95347bdf9fbd8c23707163b34d4a0ef9912c82268a043f414e1a0",
+      "created_at": "2026-05-29T14:55:50.800Z"
+    },
+    {
+      "id": "att-uuid-1780389684933",
+      "registration_id": "AIA-2026-STANDARD-43606",
+      "ticket_number": "STD-MPWE1SXN-43606",
+      "serial_number": 43606,
+      "full_name": "Sarah Mudumba",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263715281168",
+      "email": "confluencesystemspvtltd@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "AI Institute Africa",
+      "position": "ICT Systems Engineer",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "AI & National Development Keynote",
+        "AI in Healthcare & Medicine",
+        "Cybersecurity in the AI Era",
+        "AI Ethics & Governance Panel",
+        "AI for Education",
+        "Networking Luncheon",
+        "Machine Learning for Agriculture",
+        "Digital Finance & FinTech",
+        "Youth in Tech Workshop",
+        "Smart Cities & Infrastructure",
+        "Startup Pitch Competition",
+        "Closing Ceremony & Awards"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "128787bcd21172f3ac8546f833a5bbd1448d8099166c99dd3e58675bb9cdca42",
+      "created_at": "2026-06-02T08:41:24.933Z"
+    },
+    {
+      "id": "att-uuid-1780391300892",
+      "registration_id": "AIA-2026-STANDARD-35153",
+      "ticket_number": "STD-MPFH4PFU-33512",
+      "serial_number": 35153,
+      "full_name": "Takudzwa Emmanuel Chakanyuka",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263715281168",
+      "email": "chakanyukatakudzwasamuel@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "AI Institute Africa",
+      "position": "ICT Systems Engineer",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-6-evt-1779463200373",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "Startup Pitch Competition",
+        "AI Ethics & Governance Panel"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "893597f17becd9b9a921493d258dc580dfb92050860d93c8d12d7767519a42c1",
+      "created_at": "2026-06-02T09:08:20.892Z"
+    },
+    {
+      "id": "att-uuid-1780391450027",
+      "registration_id": "AIA-2026-STANDARD-66096",
+      "ticket_number": "STD-MPFH4PFU-33512",
+      "serial_number": 66096,
+      "full_name": "Takudzwa Emmanuel Chakanyuka",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263715281168",
+      "email": "confluencesystemspvtltd@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "AI Institute Africa",
+      "position": "ICT Systems Engineer",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-6-evt-1779463200373",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "Digital Finance & FinTech",
+        "Cybersecurity in the AI Era",
+        "Startup Pitch Competition"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "a4f69a854ab4e4be7a7b5e7237fef137967efd21e44f9309cd03bf32d1ad48a2",
+      "created_at": "2026-06-02T09:10:50.027Z"
+    },
+    {
+      "id": "att-uuid-1780392018294",
+      "registration_id": "AIA-2026-STANDARD-69945",
+      "ticket_number": "STD-MPWFFTD9-69945",
+      "serial_number": 69945,
+      "full_name": "Alice Tester",
+      "phone": "+263771234567",
+      "email": "alice.tester+acme@example.com",
+      "organization": "ACME Corporation",
+      "event_id": [
+        "evt-1779463200373",
+        "evt-1779438242023"
+      ],
+      "ticket_category": "standard",
+      "qr_token": "00e37765ff741b7bc66f5d62fadc5b459530555709e2e9498d9a365ea71e7813",
+      "created_at": "2026-06-02T09:20:18.294Z"
+    },
+    {
+      "id": "att-uuid-1780392025646",
+      "registration_id": "AIA-2026-STANDARD-43989",
+      "ticket_number": "STD-MPWFFTD9-69945",
+      "serial_number": 43989,
+      "full_name": "Bob Tester",
+      "phone": "+263771234567",
+      "email": "bob.tester+acme@example.com",
+      "organization": "ACME Corporation",
+      "event_id": [
+        "evt-1779463200373",
+        "evt-1779438242023"
+      ],
+      "ticket_category": "standard",
+      "qr_token": "e7f191fe8e93c2f75278cbeb127ae76dbbe214ecd07c5b386a9ec2980a0b7df4",
+      "created_at": "2026-06-02T09:20:25.646Z"
+    },
+    {
+      "id": "att-uuid-1780392207639",
+      "registration_id": "AIA-2026-STANDARD-12732",
+      "ticket_number": "STD-MPFH4PFU-33512",
+      "serial_number": 12732,
+      "full_name": "Takudzwa Emmanuel Chakanyuka",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263715281168",
+      "email": "confluencesystemspvtltd@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "AI Institute Africa",
+      "position": "ICT Systems Engineer",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "Youth in Tech Workshop"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "f2e4b63fb47d9611e3bcb72470ecb875a1a056472b1ba0a65fd3cfdd5c457f16",
+      "created_at": "2026-06-02T09:23:27.639Z"
+    },
+    {
+      "id": "att-uuid-1780392338636",
+      "registration_id": "AIA-2026-STANDARD-39764",
+      "ticket_number": "STD-MPFH4PFU-33512",
+      "serial_number": 39764,
+      "full_name": "Mr Shumba",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263715281168",
+      "email": "samueltk832@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "AI Institute Africa",
+      "position": "CEO",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "Digital Finance & FinTech",
+        "Cybersecurity in the AI Era",
+        "AI for Education"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "74682902b9debd82e64eb7d4e05be6eb45301be5846e86ff1625d54bdbe66ddb",
+      "created_at": "2026-06-02T09:25:38.636Z"
+    },
+    {
+      "id": "att-uuid-1780392472478",
+      "registration_id": "AIA-2026-STANDARD-32534",
+      "ticket_number": "STD-MPWFPJTD-32534",
+      "serial_number": 32534,
+      "full_name": "Confluence Systems",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263715281168",
+      "email": "confluencesystems733@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "Econet",
+      "position": "Assistant Engineer ",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "AI & National Development Keynote",
+        "AI in Healthcare & Medicine",
+        "Smart Cities & Infrastructure"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "bbce40c17961ca93b343792717a1617d2d034b79afb82a1f6e1d4fa6f57ebf49",
+      "created_at": "2026-06-02T09:27:52.478Z"
+    },
+    {
+      "id": "att-uuid-1780393101895",
+      "registration_id": "AIA-2026-STANDARD-53092",
+      "ticket_number": "STD-MPWG31H5-53092",
+      "serial_number": 53092,
+      "full_name": "Test TXN",
+      "phone": "+263771112223",
+      "email": "test.txn+corp@example.com",
+      "organization": "CorpX",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "qr_token": "4d171ac8fe7bef9ccd2cd1b93ba4c4ade7fa10accaa22b17532c7e8face39a0c",
+      "created_at": "2026-06-02T09:38:21.895Z"
+    },
+    {
+      "id": "att-uuid-1780393927522",
+      "registration_id": "AIA-2026-VIP-63314",
+      "ticket_number": "CUSTOM-VIP-99999",
+      "serial_number": 63314,
+      "full_name": "Input Ticket Test",
+      "phone": "+263771234567",
+      "email": "input.ticket@test.com",
+      "organization": "TestCorp",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "vip",
+      "qr_token": "784abbcb32cfdaf99b586e87e1c67787e7feb3845d35f911627147f2eaae5151",
+      "created_at": "2026-06-02T09:52:07.522Z"
+    },
+    {
+      "id": "att-uuid-1780394162744",
+      "registration_id": "AIA-2026-STANDARD-49515",
+      "ticket_number": "STD-MPFH4PFU-33512",
+      "serial_number": 49515,
+      "full_name": "Mr Shumba",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263715281168",
+      "email": "confluencesystems733@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "AI Institute Africa",
+      "position": "ICT Systems Engineer",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "AI & National Development Keynote",
+        "AI in Healthcare & Medicine",
+        "AI Ethics & Governance Panel",
+        "Startup Pitch Competition"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "1840b6c0c855d0aa071f5b112f5a47e4ec1de2499545f0ad3bd4617f826e7fe6",
+      "created_at": "2026-06-02T09:56:02.745Z"
+    },
+    {
+      "id": "att-uuid-1780394267080",
+      "registration_id": "AIA-2026-STANDARD-42884",
+      "ticket_number": "STD-MPWGS0JM-42884",
+      "serial_number": 42884,
+      "full_name": "Takudzwa Emmanuel Chakanyuka",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263715281168",
+      "email": "chakanyukatakudzwasamuel@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "sdf",
+      "position": "fg",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "Closing Ceremony & Awards"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "31cb24380b759645d8f39c6d9159ded1506ee39f39eb39c4d4ceb3589406523c",
+      "created_at": "2026-06-02T09:57:47.080Z"
+    },
+    {
+      "id": "att-uuid-1780394793722",
+      "registration_id": "AIA-2026-STANDARD-57927",
+      "ticket_number": "27EII-AIA",
+      "serial_number": 57927,
+      "full_name": "Mr Shumba",
+      "gender": "male",
+      "date_of_birth": "",
+      "national_id": "",
+      "phone": "+263715281168",
+      "email": "confluencesystems733@gmail.com",
+      "country": "Zimbabwe",
+      "city": "Harare",
+      "address": "",
+      "organization": "fgh",
+      "position": "fgh",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "attendance_days": [
+        "Day 1",
+        "Day 2",
+        "Day 3"
+      ],
+      "preferred_sessions": [
+        "AI & National Development Keynote",
+        "AI in Healthcare & Medicine"
+      ],
+      "dietary_preference": "none",
+      "special_requirements": "",
+      "qr_token": "3739b51d5bf16f1e6d9276e471c81c61c77280a0b7d9b6bdf613706c4f16bd65",
+      "created_at": "2026-06-02T10:06:33.722Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pmt-uuid-13",
+      "attendee_id": "att-uuid-13",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "usd",
+      "transaction_reference": "TXN-REF-10013",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-14",
+      "attendee_id": "att-uuid-14",
+      "amount": 25,
+      "currency": "USD",
+      "payment_method": "usd",
+      "transaction_reference": "TXN-REF-10014",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779366934239",
+      "attendee_id": "att-uuid-1779366934238",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "swipe",
+      "transaction_reference": "AER202608",
+      "status": "paid",
+      "approved_at": "2026-05-21T14:45:37.521Z"
+    },
+    {
+      "id": "pmt-uuid-1779371911681",
+      "attendee_id": "att-uuid-1779371911680",
+      "payment_method": "ecocash"
+    },
+    {
+      "id": "pmt-uuid-1779372004257",
+      "attendee_id": "att-uuid-1779372004257",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "ecocash",
+      "transaction_reference": "ECO-9988-TRANSFORM",
+      "status": "paid",
+      "approved_at": "2026-05-21T14:00:04.574Z"
+    },
+    {
+      "id": "pmt-uuid-1779372595132",
+      "attendee_id": "att-uuid-1779372595132",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "bank_transfer",
+      "transaction_reference": "Awer303876",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1779374111410",
+      "attendee_id": "att-uuid-1779374111410",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "bank_transfer",
+      "transaction_reference": "fghjrt6",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1779374523679",
+      "attendee_id": "att-uuid-1779374523679",
+      "amount": 25,
+      "currency": "USD",
+      "payment_method": "usd",
+      "transaction_reference": "",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1779375740161",
+      "attendee_id": "att-uuid-1779375740160",
+      "amount": 0,
+      "currency": "USD",
+      "payment_method": "usd",
+      "transaction_reference": "",
+      "status": "complimentary"
+    },
+    {
+      "id": "pmt-uuid-1779459021275",
+      "attendee_id": "att-uuid-1779459021274",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "bank_transfer",
+      "transaction_reference": "ghjktyui",
+      "status": "paid",
+      "approved_at": "2026-05-27T15:18:14.831Z"
+    },
+    {
+      "id": "pmt-uuid-1779808855913",
+      "attendee_id": "att-uuid-1779808855913",
+      "amount": 250,
+      "currency": "USD",
+      "payment_method": "ECOCASH",
+      "transaction_reference": "TXN-REF-10006",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779808855966",
+      "attendee_id": "att-uuid-1779808855965",
+      "amount": 250,
+      "currency": "USD",
+      "payment_method": "ECOCASH",
+      "transaction_reference": "TXN-REF-10012",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779814890749",
+      "attendee_id": "att-uuid-1779814890748",
+      "amount": 450,
+      "currency": "USD",
+      "payment_method": "bank_transfer",
+      "transaction_reference": "fghjkyu566",
+      "status": "paid",
+      "approved_at": "2026-05-28T06:42:49.970Z"
+    },
+    {
+      "id": "pmt-uuid-1779896968015",
+      "attendee_id": "att-uuid-1779896968015",
+      "amount": 25,
+      "currency": "USD",
+      "payment_method": "swipe",
+      "transaction_reference": "fgljkh",
+      "status": "paid",
+      "approved_at": "2026-05-28T06:42:36.733Z"
+    },
+    {
+      "id": "pmt-uuid-1779901648618",
+      "attendee_id": "att-uuid-1779901648614",
+      "amount": 250,
+      "currency": "USD",
+      "payment_method": "bank_transfer",
+      "transaction_reference": "hjklbnmyuio",
+      "status": "paid",
+      "approved_at": "2026-05-28T06:42:38.002Z"
+    },
+    {
+      "id": "pmt-uuid-1779905594665",
+      "attendee_id": "att-uuid-1779905594664",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905594640-0",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779905606464",
+      "attendee_id": "att-uuid-1779905606464",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905606461-1",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779905619043",
+      "attendee_id": "att-uuid-1779905619043",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905619040-2",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779905627076",
+      "attendee_id": "att-uuid-1779905627076",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905627073-3",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779905633157",
+      "attendee_id": "att-uuid-1779905633157",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905633154-4",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779905652624",
+      "attendee_id": "att-uuid-1779905652624",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905652622-5",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779905658105",
+      "attendee_id": "att-uuid-1779905658105",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905658103-6",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779905664612",
+      "attendee_id": "att-uuid-1779905664612",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905664608-7",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779905670018",
+      "attendee_id": "att-uuid-1779905670018",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905670015-8",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779905675448",
+      "attendee_id": "att-uuid-1779905675448",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905675442-9",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779905681021",
+      "attendee_id": "att-uuid-1779905681021",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905681018-10",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779905686953",
+      "attendee_id": "att-uuid-1779905686953",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905686950-11",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779905692551",
+      "attendee_id": "att-uuid-1779905692551",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905692549-12",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779905698154",
+      "attendee_id": "att-uuid-1779905698154",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905698152-13",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779905702985",
+      "attendee_id": "att-uuid-1779905702985",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905702984-14",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779905708299",
+      "attendee_id": "att-uuid-1779905708299",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905708297-15",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779905713582",
+      "attendee_id": "att-uuid-1779905713582",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905713581-16",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779905721071",
+      "attendee_id": "att-uuid-1779905721071",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905721070-17",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779905727439",
+      "attendee_id": "att-uuid-1779905727439",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "external",
+      "transaction_reference": "SYNC-1779905727438-18",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779959218547",
+      "attendee_id": "att-uuid-1779959218546",
+      "amount": 530,
+      "currency": "USD",
+      "payment_method": "bank_transfer",
+      "transaction_reference": "fghjk",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1779969966982",
+      "attendee_id": "att-uuid-1779969966979",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "usd",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1779973008683",
+      "attendee_id": "att-uuid-1779973008679",
+      "amount": 200,
+      "currency": "USD",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779973090854",
+      "attendee_id": "att-uuid-1779973090850",
+      "amount": 200,
+      "currency": "USD",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779973108697",
+      "attendee_id": "att-uuid-1779973108697",
+      "amount": 200,
+      "currency": "USD",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1779973798844",
+      "attendee_id": "att-uuid-1779973798830",
+      "amount": 530,
+      "currency": "USD",
+      "payment_method": "swipe",
+      "transaction_reference": "hjkfoo",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1779983681407",
+      "attendee_id": "att-uuid-1779983681403",
+      "amount": 1140,
+      "currency": "USD",
+      "payment_method": "bank_transfer",
+      "transaction_reference": "AYUET2026",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1779985656424",
+      "attendee_id": "att-uuid-1779985656421",
+      "amount": 1440,
+      "currency": "USD",
+      "payment_method": "swipe",
+      "transaction_reference": "ghjkl;",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1779986579089",
+      "attendee_id": "att-uuid-1779986579088",
+      "amount": 600,
+      "currency": "USD",
+      "payment_method": "swipe",
+      "transaction_reference": "76hhdk88",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1780053992940",
+      "attendee_id": "att-uuid-1780053992939",
+      "amount": 1140,
+      "currency": "USD",
+      "payment_method": "ecocash",
+      "transaction_reference": "wfvfff",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1780055203097",
+      "attendee_id": "att-uuid-1780055203097",
+      "amount": 1530,
+      "currency": "USD",
+      "payment_method": "swipe",
+      "transaction_reference": "PL90388-34",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1780056130802",
+      "attendee_id": "att-uuid-1780056130801",
+      "amount": 50,
+      "currency": "USD",
+      "payment_method": "Bank Transfer",
+      "transaction_reference": "TXN100236",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1780056137732",
+      "attendee_id": "att-uuid-1780056137732",
+      "amount": 50,
+      "currency": "USD",
+      "payment_method": "Card Payment",
+      "transaction_reference": "TXN100237",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1780057645176",
+      "attendee_id": "att-uuid-1780057645176",
+      "amount": 50,
+      "currency": "USD",
+      "payment_method": "USD Cash",
+      "transaction_reference": "TXN100234",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1780057650761",
+      "attendee_id": "att-uuid-1780057650761",
+      "amount": 50,
+      "currency": "USD",
+      "payment_method": "EcoCash",
+      "transaction_reference": "TXN100235",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1780057656492",
+      "attendee_id": "att-uuid-1780057656492",
+      "amount": 50,
+      "currency": "USD",
+      "payment_method": "Bank Transfer",
+      "transaction_reference": "TXN100236",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1780057661482",
+      "attendee_id": "att-uuid-1780057661482",
+      "amount": 50,
+      "currency": "USD",
+      "payment_method": "Card Payment",
+      "transaction_reference": "TXN100237",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1780057665953",
+      "attendee_id": "att-uuid-1780057665953",
+      "amount": 50,
+      "currency": "USD",
+      "payment_method": "USD Cash",
+      "transaction_reference": "TXN100238",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1780059651548",
+      "attendee_id": "att-uuid-1780059651548",
+      "amount": 250,
+      "currency": "USD",
+      "payment_method": "ecocash",
+      "transaction_reference": "EXT-SYNC-001",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1780066316368",
+      "attendee_id": "att-uuid-1780066316368",
+      "amount": 1140,
+      "currency": "USD",
+      "payment_method": "swipe",
+      "transaction_reference": "GHJKL",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1780066550800",
+      "attendee_id": "att-uuid-1780066550800",
+      "amount": 50,
+      "currency": "USD",
+      "payment_method": "USD Cash",
+      "transaction_reference": "TXN100238",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1780389684933",
+      "attendee_id": "att-uuid-1780389684933",
+      "amount": 1140,
+      "currency": "USD",
+      "payment_method": "swipe",
+      "transaction_reference": "yrti864",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1780391300895",
+      "attendee_id": "att-uuid-1780391300892",
+      "amount": 1530,
+      "currency": "USD",
+      "payment_method": "swipe",
+      "transaction_reference": "trkk",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1780391450040",
+      "attendee_id": "att-uuid-1780391450027",
+      "amount": 1530,
+      "currency": "USD",
+      "payment_method": "swipe",
+      "transaction_reference": "hrkkkr",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1780392018294",
+      "attendee_id": "att-uuid-1780392018294",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "usd",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1780392025646",
+      "attendee_id": "att-uuid-1780392025646",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "usd",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1780392207639",
+      "attendee_id": "att-uuid-1780392207639",
+      "amount": 1140,
+      "currency": "USD",
+      "payment_method": "swipe",
+      "transaction_reference": "ruejj",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1780392338636",
+      "attendee_id": "att-uuid-1780392338636",
+      "amount": 1140,
+      "currency": "USD",
+      "payment_method": "swipe",
+      "transaction_reference": "FGUINH",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1780392472479",
+      "attendee_id": "att-uuid-1780392472478",
+      "amount": 1140,
+      "currency": "USD",
+      "payment_method": "swipe",
+      "transaction_reference": "jkfkffr",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1780393101896",
+      "attendee_id": "att-uuid-1780393101895",
+      "amount": 100,
+      "currency": "USD",
+      "payment_method": "ecocash",
+      "transaction_reference": "TXN-ABC-12345",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1780393927522",
+      "attendee_id": "att-uuid-1780393927522",
+      "amount": 150,
+      "currency": "USD",
+      "payment_method": "cash",
+      "status": "paid"
+    },
+    {
+      "id": "pmt-uuid-1780394162746",
+      "attendee_id": "att-uuid-1780394162744",
+      "amount": 1140,
+      "currency": "USD",
+      "payment_method": "swipe",
+      "transaction_reference": "ghjk",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1780394267080",
+      "attendee_id": "att-uuid-1780394267080",
+      "amount": 570,
+      "currency": "USD",
+      "payment_method": "swipe",
+      "transaction_reference": "fdd",
+      "status": "pending"
+    },
+    {
+      "id": "pmt-uuid-1780394793724",
+      "attendee_id": "att-uuid-1780394793722",
+      "amount": 1140,
+      "currency": "USD",
+      "payment_method": "swipe",
+      "transaction_reference": "GHDJ",
+      "status": "pending"
+    }
+  ],
+  "checkin_logs": [
+    {
+      "id": "chk-uuid-13",
+      "attendee_id": "att-uuid-13",
+      "checked_in_at": "2026-05-21T11:17:14.729Z",
+      "checked_in_by": "Gate Scanner A",
+      "method": "qr_scan",
+      "is_valid": true
+    },
+    {
+      "id": "chk-uuid-14",
+      "attendee_id": "att-uuid-14",
+      "checked_in_at": "2026-05-21T10:17:14.729Z",
+      "checked_in_by": "Gate Scanner A",
+      "method": "qr_scan",
+      "is_valid": true
+    },
+    {
+      "id": "chk-uuid-1779371914182",
+      "attendee_id": "att-uuid-1779371911680",
+      "checked_in_at": "2026-05-21T13:58:34.182Z",
+      "checked_in_by": "Lane 1 Main Gate",
+      "method": "qr_scan",
+      "is_valid": true
+    },
+    {
+      "id": "chk-uuid-1779374737662",
+      "attendee_id": "att-uuid-1779366934238",
+      "checked_in_at": "2026-05-21T14:45:37.661Z",
+      "checked_in_by": "Admin Counter Override",
+      "method": "manual",
+      "is_valid": true
+    },
+    {
+      "id": "chk-uuid-1780393494403",
+      "attendee_id": "att-uuid-1780392018294",
+      "checked_in_at": "2026-06-02T09:44:54.401Z",
+      "checked_in_by": "Manual Gate Keyboard",
+      "method": "manual",
+      "is_valid": true
+    },
+    {
+      "id": "chk-uuid-1780393607715",
+      "attendee_id": "att-uuid-1779901648614",
+      "checked_in_at": "2026-06-02T09:46:47.715Z",
+      "checked_in_by": "Manual Gate Keyboard",
+      "method": "manual",
+      "is_valid": true
+    }
+  ],
+  "attendee_events": [
+    {
+      "id": "aevt-1779959218547-445",
+      "attendee_id": "att-uuid-1779959218546",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "amount": 450,
+      "currency": "USD",
+      "created_at": "2026-05-28T09:06:58.547Z"
+    },
+    {
+      "id": "aevt-1779959218547-315",
+      "attendee_id": "att-uuid-1779959218546",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "standard",
+      "amount": 80,
+      "currency": "USD",
+      "created_at": "2026-05-28T09:06:58.547Z"
+    },
+    {
+      "id": "aevt-1779969966982-705",
+      "attendee_id": "att-uuid-1779969966979",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "created_at": "2026-05-28T12:06:06.982Z"
+    },
+    {
+      "id": "aevt-1779969966982-889",
+      "attendee_id": "att-uuid-1779969966979",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "student",
+      "created_at": "2026-05-28T12:06:06.982Z"
+    },
+    {
+      "id": "aevt-1779971048736-476",
+      "attendee_id": "att-uuid-1779969966979",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "vip",
+      "created_at": "2026-05-28T12:24:08.739Z"
+    },
+    {
+      "id": "aevt-1779973230475-885",
+      "attendee_id": "att-uuid-1779973108697",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "vip",
+      "created_at": "2026-05-28T13:00:30.477Z"
+    },
+    {
+      "id": "aevt-1779973798844-684",
+      "attendee_id": "att-uuid-1779973798830",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "standard",
+      "amount": 80,
+      "currency": "USD",
+      "created_at": "2026-05-28T13:09:58.845Z"
+    },
+    {
+      "id": "aevt-1779973798845-49",
+      "attendee_id": "att-uuid-1779973798830",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "amount": 450,
+      "currency": "USD",
+      "created_at": "2026-05-28T13:09:58.846Z"
+    },
+    {
+      "id": "aevt-1779983681407-107",
+      "attendee_id": "att-uuid-1779983681403",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "amount": 570,
+      "currency": "USD",
+      "created_at": "2026-05-28T15:54:41.407Z"
+    },
+    {
+      "id": "aevt-1779983681407-999",
+      "attendee_id": "att-uuid-1779983681403",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779438242023",
+      "amount": 570,
+      "currency": "USD",
+      "created_at": "2026-05-28T15:54:41.407Z"
+    },
+    {
+      "id": "aevt-1779985656424-419",
+      "attendee_id": "att-uuid-1779985656421",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-5-evt-1779463200373",
+      "amount": 720,
+      "currency": "USD",
+      "created_at": "2026-05-28T16:27:36.424Z"
+    },
+    {
+      "id": "aevt-1779985656424-528",
+      "attendee_id": "att-uuid-1779985656421",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-3-evt-1779438242023",
+      "amount": 720,
+      "currency": "USD",
+      "created_at": "2026-05-28T16:27:36.424Z"
+    },
+    {
+      "id": "aevt-1779986579090-183",
+      "attendee_id": "att-uuid-1779986579088",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "student",
+      "ticket_tier_id": "tier-0-evt-1779463200373",
+      "amount": 300,
+      "currency": "USD",
+      "created_at": "2026-05-28T16:42:59.092Z"
+    },
+    {
+      "id": "aevt-1779986579092-615",
+      "attendee_id": "att-uuid-1779986579088",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "student",
+      "ticket_tier_id": "tier-0-evt-1779438242023",
+      "amount": 300,
+      "currency": "USD",
+      "created_at": "2026-05-28T16:42:59.092Z"
+    },
+    {
+      "id": "aevt-1780053992940-457",
+      "attendee_id": "att-uuid-1780053992939",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "amount": 570,
+      "currency": "USD",
+      "created_at": "2026-05-29T11:26:32.940Z"
+    },
+    {
+      "id": "aevt-1780053992940-253",
+      "attendee_id": "att-uuid-1780053992939",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779438242023",
+      "amount": 570,
+      "currency": "USD",
+      "created_at": "2026-05-29T11:26:32.940Z"
+    },
+    {
+      "id": "aevt-1780055203097-626",
+      "attendee_id": "att-uuid-1780055203097",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-6-evt-1779463200373",
+      "amount": 765,
+      "currency": "USD",
+      "created_at": "2026-05-29T11:46:43.097Z"
+    },
+    {
+      "id": "aevt-1780055203097-756",
+      "attendee_id": "att-uuid-1780055203097",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-5-evt-1779438242023",
+      "amount": 765,
+      "currency": "USD",
+      "created_at": "2026-05-29T11:46:43.097Z"
+    },
+    {
+      "id": "aevt-1780059651548-46",
+      "attendee_id": "att-uuid-1780059651548",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "vip",
+      "created_at": "2026-05-29T13:00:51.548Z"
+    },
+    {
+      "id": "aevt-1780066316368-133",
+      "attendee_id": "att-uuid-1780066316368",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "amount": 570,
+      "currency": "USD",
+      "created_at": "2026-05-29T14:51:56.368Z"
+    },
+    {
+      "id": "aevt-1780066316368-554",
+      "attendee_id": "att-uuid-1780066316368",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779438242023",
+      "amount": 570,
+      "currency": "USD",
+      "created_at": "2026-05-29T14:51:56.368Z"
+    },
+    {
+      "id": "aevt-1780389684934-461",
+      "attendee_id": "att-uuid-1780389684933",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "amount": 570,
+      "currency": "USD",
+      "created_at": "2026-06-02T08:41:24.934Z"
+    },
+    {
+      "id": "aevt-1780389684934-917",
+      "attendee_id": "att-uuid-1780389684933",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779438242023",
+      "amount": 570,
+      "currency": "USD",
+      "created_at": "2026-06-02T08:41:24.934Z"
+    },
+    {
+      "id": "aevt-1780391300895-417",
+      "attendee_id": "att-uuid-1780391300892",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-6-evt-1779463200373",
+      "amount": 765,
+      "currency": "USD",
+      "created_at": "2026-06-02T09:08:20.896Z"
+    },
+    {
+      "id": "aevt-1780391300896-436",
+      "attendee_id": "att-uuid-1780391300892",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-5-evt-1779438242023",
+      "amount": 765,
+      "currency": "USD",
+      "created_at": "2026-06-02T09:08:20.896Z"
+    },
+    {
+      "id": "aevt-1780391450040-930",
+      "attendee_id": "att-uuid-1780391450027",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-6-evt-1779463200373",
+      "amount": 765,
+      "currency": "USD",
+      "created_at": "2026-06-02T09:10:50.040Z"
+    },
+    {
+      "id": "aevt-1780391450040-762",
+      "attendee_id": "att-uuid-1780391450027",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-5-evt-1779438242023",
+      "amount": 765,
+      "currency": "USD",
+      "created_at": "2026-06-02T09:10:50.040Z"
+    },
+    {
+      "id": "aevt-1780392207639-1",
+      "attendee_id": "att-uuid-1780392207639",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "amount": 570,
+      "currency": "USD",
+      "created_at": "2026-06-02T09:23:27.639Z"
+    },
+    {
+      "id": "aevt-1780392207639-788",
+      "attendee_id": "att-uuid-1780392207639",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779438242023",
+      "amount": 570,
+      "currency": "USD",
+      "created_at": "2026-06-02T09:23:27.639Z"
+    },
+    {
+      "id": "aevt-1780392338636-304",
+      "attendee_id": "att-uuid-1780392338636",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "amount": 570,
+      "currency": "USD",
+      "created_at": "2026-06-02T09:25:38.636Z"
+    },
+    {
+      "id": "aevt-1780392338636-20",
+      "attendee_id": "att-uuid-1780392338636",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779438242023",
+      "amount": 570,
+      "currency": "USD",
+      "created_at": "2026-06-02T09:25:38.636Z"
+    },
+    {
+      "id": "aevt-1780392472479-783",
+      "attendee_id": "att-uuid-1780392472478",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "amount": 570,
+      "currency": "USD",
+      "created_at": "2026-06-02T09:27:52.479Z"
+    },
+    {
+      "id": "aevt-1780392472479-498",
+      "attendee_id": "att-uuid-1780392472478",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779438242023",
+      "amount": 570,
+      "currency": "USD",
+      "created_at": "2026-06-02T09:27:52.479Z"
+    },
+    {
+      "id": "aevt-1780394162746-612",
+      "attendee_id": "att-uuid-1780394162744",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "amount": 570,
+      "currency": "USD",
+      "created_at": "2026-06-02T09:56:02.746Z"
+    },
+    {
+      "id": "aevt-1780394162746-101",
+      "attendee_id": "att-uuid-1780394162744",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779438242023",
+      "amount": 570,
+      "currency": "USD",
+      "created_at": "2026-06-02T09:56:02.746Z"
+    },
+    {
+      "id": "aevt-1780394793724-900",
+      "attendee_id": "att-uuid-1780394793722",
+      "event_id": "evt-1779463200373",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779463200373",
+      "amount": 570,
+      "currency": "USD",
+      "created_at": "2026-06-02T10:06:33.724Z"
+    },
+    {
+      "id": "aevt-1780394793724-233",
+      "attendee_id": "att-uuid-1780394793722",
+      "event_id": "evt-1779438242023",
+      "ticket_category": "standard",
+      "ticket_tier_id": "tier-1-evt-1779438242023",
+      "amount": 570,
+      "currency": "USD",
+      "created_at": "2026-06-02T10:06:33.724Z"
+    }
+  ],
+  "email_logs": [],
+  "uploads": [
+    {
+      "id": "upl-1780055477699",
+      "filename": "Payment Tracker Updated - AI Summit Masvingo -20  May 2026.xlsx",
+      "path": "C:\\Users\\USER 2\\Downloads\\smart ticketing\\aia-ticketing\\data\\uploads\\1780055477696-Payment_Tracker_Updated_-_AI_Summit_Masvingo_-20__May_2026.xlsx",
+      "uploaded_at": "2026-05-29T11:51:17.699Z"
+    },
+    {
+      "id": "upl-1780056028500",
+      "filename": "attendee_database_import_mock_filled.xlsx",
+      "path": "C:\\Users\\USER 2\\Downloads\\smart ticketing\\aia-ticketing\\data\\uploads\\1780056028491-attendee_database_import_mock_filled.xlsx",
+      "uploaded_at": "2026-05-29T12:00:28.500Z"
+    },
+    {
+      "id": "upl-1780057365352",
+      "filename": "attendee_database_import_mock_filled.xlsx",
+      "path": "C:\\Users\\USER 2\\Downloads\\smart ticketing\\aia-ticketing\\data\\uploads\\1780057365350-attendee_database_import_mock_filled.xlsx",
+      "uploaded_at": "2026-05-29T12:22:45.352Z"
+    },
+    {
+      "id": "upl-1780057619036",
+      "filename": "attendeeee.xlsx",
+      "path": "C:\\Users\\USER 2\\Downloads\\smart ticketing\\aia-ticketing\\data\\uploads\\1780057619023-attendeeee.xlsx",
+      "uploaded_at": "2026-05-29T12:26:59.037Z"
+    },
+    {
+      "id": "upl-1780065570994",
+      "filename": "attendeeee.xlsx",
+      "path": "c:\\Users\\USER 2\\Downloads\\smart ticketing\\aia-ticketing\\data\\uploads\\1780065570987-attendeeee.xlsx",
+      "uploaded_at": "2026-05-29T14:39:30.994Z"
+    },
+    {
+      "id": "upl-1780066515782",
+      "filename": "attendeeee1.xlsx",
+      "path": "c:\\Users\\USER 2\\Downloads\\smart ticketing\\aia-ticketing\\data\\uploads\\1780066515778-attendeeee1.xlsx",
+      "uploaded_at": "2026-05-29T14:55:15.782Z"
+    }
+  ]
+}
